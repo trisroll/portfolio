@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root{
+    --background-color: #6696f0;
+    --nav-background-color: #020202b2; 
+}
+
+/* Global Styling */
+.g-base{
+    background-color: var(--background-color);
+
+    
+    font-family: "Rubik", "Helvetica", "Sans-serif";
+    font-size: 1rem;
+    color: #;
+}
