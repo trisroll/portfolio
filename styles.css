@@ -1,16 +1,111 @@
 @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 
 :root{
-    --background-color: #6696f0;
-    --nav-background-color: #020202b2; 
+    --background-color: #346a80;
+    --header-background-color: #0f749c49;
+    --heading-text-color: #000000; 
+    --nav-text-color: #000000;
+    --nav-background-color: #13264b7c;
+    --nav-hover-text: #ffffff;
+    
 }
 
 /* Global Styling */
 .g-base{
-    background-color: var(--background-color);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: max-content auto max-content;
 
-    
+    margin: 0px;
+    width: 100%;
+    min-height: 100dvh;
     font-family: "Rubik", "Helvetica", "Sans-serif";
     font-size: 1rem;
-    color: #;
 }
+
+.g-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: var(--header-background-color);    
+    padding: 10px;
+}
+
+.g-heading{
+    color: var(--heading-text-color);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.g-nav{
+    
+    & a{
+        text-decoration: none;
+        color: var(--nav-text-color);
+        padding: 3px;
+        border: 3px solid var(--nav-text-color);
+        border-radius: 15px;
+        
+        &:hover{
+            padding: 5px;
+            background-color: var(--nav-background-color);
+            color: var(--nav-hover-text);
+        }
+        &:active{
+            background-color: ;
+        }
+    }
+    
+}
+
+.g-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    
+    font-size: .7rem;
+    padding: 0px 10px 0px 10px;
+    background-color: var(--header-background-color);
+}
+
+/* Page styling */
+
+#p-welcome{
+    display: flex;
+    align-items: center;
+    background-color: var(--background-color);
+
+    & #s-about h2{
+        justify-self: center;
+    }
+    & #s-about p{
+        padding: 10px;
+    }
+} 
+
+#p-resume{
+    background-color: var(--background-color);
+
+}
+
+#p-resume #s-content{
+    display: flex;
+}
+
+#p-resume #s-content #s-contact{
+    
+}
+
+#p-resume #s-content #s-employ{
+
+}
+
+#p-resume #s-content #s-edu{
+
+}
+
+#p-resume #s-content #s-skills{
+
+}
+
