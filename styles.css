@@ -1,12 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"); 
 
 :root{
+    /* colours */
     --background-color: #346a80;
     --header-background-color: #0f749c49;
     --heading-text-color: #000000; 
     --nav-text-color: #000000;
     --nav-background-color: #13264b7c;
     --nav-hover-text: #ffffff;
+
+    /* Font */
+    --header-font-size: 1.5rem;
+    --footer-font-size: .7rem;
+    --icons-font-size: 1.25rem;
     
 }
 
@@ -34,7 +41,7 @@
 
 .g-heading{
     color: var(--heading-text-color);
-    font-size: 1.5rem;
+    font-size: var(--header-text-font-size);
     font-weight: bold;
 }
 
@@ -64,10 +71,14 @@
     justify-content: space-between;
     align-items: end;
     
-    font-size: .7rem;
+    font-size: var(--footer-font-size);
     padding: 0px 10px 0px 10px;
     background-color: var(--header-background-color);
 }
+
+/* add styling for links that arent nav */
+
+
 
 /* Page styling */
 
@@ -86,26 +97,63 @@
 
 #p-resume{
     background-color: var(--background-color);
-
+    /* display: flex; */
+    
 }
 
 #p-resume #s-content{
     display: flex;
-}
-
-#p-resume #s-content #s-contact{
+    flex-direction: column;
+    flex-wrap: wrap;
     
 }
 
-#p-resume #s-content #s-employ{
+#p-resume #s-content #s-contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 
+    margin: 10px;
+    padding: 10px;
+    
+
+    & h3{
+        font-size: var(--header-font-size);
+        margin: 5px;
+    }
+    & p{
+        margin: 0px;
+              
+    }
+    & #s-social-icons{
+        font-size: var(--icons-font-size);
+    }
+}
+
+
+#p-resume #s-content #s-employ{
+    border: 2px solid #000000;
+    border-radius: 20px;
+    
+    margin: 10px;
+    padding: clamp(1rem, 4vw, 3rem);
 }
 
 #p-resume #s-content #s-edu{
-
+    border: 2px solid #000000;
+    border-radius: 20px;
+    /* align-self: flex-start; */
+    margin: 10px;
+    padding: clamp(1rem, 4vw, 3rem);;
 }
 
 #p-resume #s-content #s-skills{
-
+    border: 2px solid #000000;
+    border-radius: 20px;
+    
+    margin: 10px;
+    padding: clamp(1rem, 4vw, 3rem);
 }
+
+/* multipage styling */
 
