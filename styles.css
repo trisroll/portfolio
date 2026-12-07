@@ -3,15 +3,16 @@
 
 :root{
     /* colours */
-    --background-color: #346a80;
-    --header-footer-background-color: #0f749c49;
-    --header-footer-text-color: #000000; 
-    --nav-text-color: #000000;
-    --nav-background-color: #13264b7c;
-    --nav-hover-text: #ffffff;
+    --background-color: #FFFDF2;
+    --header-footer-background-color: #000;
+    --header-footer-text-color: #fff; 
+    --nav-text-color: #fff;
+    --nav-background-color: #fffdf2;
+    --nav-hover-text: #000;
 
     /* Font Size */
     --header-font-size: 1.5rem;
+    --subheader-font-size: 1.25rem;
     --footer-font-size: .7rem;
     --icons-font-size: 1.25rem;
 }
@@ -28,6 +29,7 @@
     min-height: 100dvh;
     font-family: "Rubik", "Helvetica", "Sans-serif";
     font-size: 1rem;
+    background-color: var(--background-color);
 }
 
 .g-header{
@@ -59,9 +61,7 @@
             background-color: var(--nav-background-color);
             color: var(--nav-hover-text);
         }
-        &:active{
-            background-color: ;
-        }
+        
     }
     
 }
@@ -96,13 +96,12 @@
 
 
 /* Page styling */
-
+/* Home page */
 #p-welcome{
     display: flex;
     align-items: center;
-    background-color: var(--background-color);
-
-    & #s-about h2{
+    
+    & #s-about h1{
         justify-self: center;
     }
     & #s-about p{
@@ -110,20 +109,16 @@
     }
 } 
 
-#p-resume{
-    background-color: var(--background-color);
-    /* display: flex; */
-    
-}
+/* resume page */
 
-#p-resume #s-content{
+/* #p-resume{
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
-    
-}
+    remove before submit
+} */ 
 
-#p-resume #s-content #s-contact{
+#p-resume #s-contact{
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -132,7 +127,7 @@
     padding: 10px;
     
 
-    & h3{
+    & h1{
         font-size: var(--header-font-size);
         margin: 5px;
     }
@@ -145,8 +140,8 @@
     }
 }
 
-
-#p-resume #s-content #s-employ{
+/* condense */
+#p-resume #s-employ{
     display: grid;
     grid-template-columns: 1fr 2fr;
     
@@ -155,9 +150,9 @@
     border-radius: 20px;
     
     
-    margin: auto;
+    margin: 20px;
     padding: 3%;
-    & h3{
+    & h1{
         grid-column: 1 / 2;
         grid-row: 1 / 3;
     }
@@ -167,7 +162,7 @@
     }
 }
 
-#p-resume #s-content #s-edu{
+#p-resume #s-edu{
     display: grid;
     grid-template-columns:1fr 2fr;
 
@@ -175,9 +170,9 @@
     border-radius: 20px;
     
     
-    margin: auto;
+    margin:10px 20px;
     padding: 3%;
-    & h3{
+    & h1{
         grid-column: 1 / 2;
         grid-row: 1 / 3;
     }
@@ -187,7 +182,7 @@
     }
 }
 
-#p-resume #s-content #s-skills{
+#p-resume #s-skills{
     display: grid;
     grid-template-columns: 1fr 2fr;
 
@@ -195,9 +190,9 @@
     border-radius: 20px;
     
     
-    margin: auto;
+    margin: 20px;
     padding: 3%;
-    & h3{
+    & h1{
         grid-column: 1 / 2;
         grid-row: 1 / 3;
     }
@@ -207,7 +202,7 @@
     }
 }
 
-#p-resume #s-content #s-interests{
+#p-resume #s-interests{
     display: grid;
     grid-template-columns: 1fr 2fr;
     
@@ -216,9 +211,9 @@
     border-radius: 20px;
     
     
-    margin: auto;
+    margin: 20px;
     padding: 3%;
-    & h3{
+    & h1{
         grid-column: 1 / 2;
         grid-row: 1 / 3;
     }
@@ -229,5 +224,50 @@
 
 }
 
-/* multipage styling */
+/* Samples */
 
+#p-samples-main #s-sample-card,
+#p-samples-other #s-sample-card{
+    display: flex;
+    
+    margin: 10px 5px;
+    
+    & img{
+        border-radius: 15px;
+    }
+
+    & h1{
+        font-size: var(--header-font-size);
+    }
+    & section{
+        padding-left: 30px;
+    }
+}
+
+#p-samples-main #s-sample-card-alt,
+#p-samples-other #s-sample-card-alt{
+    display: flex;
+    flex-direction: row-reverse;
+    
+    margin: 10px 5px;
+    
+
+    & img{
+        border-radius: 15px;
+    }
+
+    & h1{       
+        font-size: var(--header-font-size);
+    }
+    & section{
+        padding-left: 30px;
+    }
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 850px)  {

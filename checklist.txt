@@ -1,0 +1,8 @@
+write welcome message on home page
+condense web app styling
+add accented 'e' to resume
+add samples to other samples
+add links to samples
+nail down colour scheme (if light add border to pictures?)
+fill out media query
+w3c
