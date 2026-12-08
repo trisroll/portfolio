@@ -29,6 +29,7 @@
     
     margin: 0px;
     width: 100%;
+    min-height: 100vh;
     min-height: 100dvh;
     font-family: "Rubik", "Helvetica", "Sans-serif";
     font-size: 1rem;
