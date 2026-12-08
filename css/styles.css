@@ -64,7 +64,6 @@
         border-radius: 15px;
         
         &:hover{
-            padding: 5px;
             background-color: var(--nav-background-color);
             color: var(--nav-hover-text);
         }
